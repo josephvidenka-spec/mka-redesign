@@ -1,6 +1,6 @@
 {
   // Static site: Cloudflare serves the files in ./public as-is (no build step).
-  "name": "mka-redesign",
+  "name": "mkaworld-redesign",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./public",
