@@ -1,0 +1,34 @@
+{
+ "title": "Ford Aerospace - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2022/06/Ford-Aerospace-Testimonial.png",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Ford Aerospace",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Ford-Aerospace-Testimonial.png",
+    "alt": "Ford Aerospace",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "text",
+    "html": "<h3><strong>Creating a Winning Edge</strong></h3><p>I would like to acknowledge the benefits of Mark Kamin’s work with me relative to preparing key management personnel on the Ford Aerospace team for oral presentations to NASA. The overall presentations are a key part in demonstrating Ford’s ability to manage the Space Transportation Systems Operations Contract (Space Shuttle Program). Mark’s insight into human possibilities and commitment to getting the results required to create a “winning edge” have been very useful to me on the project. His contribution to producing results is always consistent and demonstrates itself in a committed way.</p>"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "R.P. Mueller, Development Manager Human Resources",
+    "href": null
+   }
+  ]
+ ]
+}

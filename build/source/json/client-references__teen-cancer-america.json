@@ -1,0 +1,34 @@
+{
+ "title": "Teen Cancer America - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2022/06/Teen-Cancer-America-Testimonial.png",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Teen Cancer America",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Teen-Cancer-America-Testimonial.png",
+    "alt": "Teen Cancer America",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "text",
+    "html": "<p>Mark Kamin &amp; Associates provides the ‘secret sauce’ for leadership development and team improvement. Their combination of philosophy, neuro linguistics and positive reinforcement delivers a transformative change in performance. Learning to think differently is a management revelation. An added bonus is the value it can add to your personal life. The MKA team is the best investment that any organization can make.</p>"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Simon Davies, Executive Director Teen Cancer America",
+    "href": null
+   }
+  ]
+ ]
+}

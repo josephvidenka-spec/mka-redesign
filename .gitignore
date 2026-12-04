@@ -1,0 +1,4 @@
+build/source/raw/
+__pycache__/
+.DS_Store
+*.zip

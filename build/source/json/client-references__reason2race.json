@@ -1,0 +1,34 @@
+{
+ "title": "Reason2Race - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2022/06/Reason2Race-Testimonial.png",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Reason2Race",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Reason2Race-Testimonial.png",
+    "alt": "Race testimonial",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "text",
+    "html": "<p>The Being A Leader course has given me a new way to lead others. Before the course, I thought leadership needed to look a certain way and follow a prescribed set of rules and procedures. I also thought leaders were born with certain characteristics and traits that if absent, one’s true potential to impact the world would never be realized. I discovered that my words, how I use and operate from them, are access to my leadership. I learned that in any given situation, I can use my words to declare a future result, take actions consistent with that declaration and inspire others on the journey with me. I now see leadership is accessible to us all, at any age, with any company title and at any time in life because it is a function of the most powerful asset we all have, our words.</p>"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Gabrielle Baumeyer, President & Co-Founder",
+    "href": null
+   }
+  ]
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "title": "Eni Petroleum - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2022/06/Eni-Petroleum-Testimonial.png",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Eni Petroleum",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Eni-Petroleum-Testimonial.png",
+    "alt": "ENI Petroleum Testimonial",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "text",
+    "html": "<p>Mark Kamin was instrumental in facilitating a transformation within Eni Petroleum. The transformation produced a higher performing organization and one which is now capable of seeing and self-correcting sources of inefficiency and low performance. I highly recommend Mark Kamin &amp; Associates to any organization interested in improving personal and company performance. Our engagement with Mark Kamin &amp; Associates occurred during our quest to improve HSE performance but ultimately led to improvement in all aspects of our business. The original idea was for the training to be limited to senior leaders of the company. However, the training and coaching proved so beneficial that a broader cross-section of the company was included. Mark’s training improved openness of communication, behavioral awareness and accountability across the organization and today we are better positioned to overcome challenges and excel in the business environment in which we operate.</p>"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Larry Allen, President & CEO",
+    "href": null
+   }
+  ]
+ ]
+}

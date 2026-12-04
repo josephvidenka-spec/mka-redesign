@@ -1,0 +1,34 @@
+{
+ "title": "Ashley Furniture Homestore - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2022/06/Ashley-Furniture-Homestore.png",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Ashley Furniture Homestore",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Ashley-Furniture-Homestore.png",
+    "alt": "Ashley Furniture Homestore",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "text",
+    "html": "<p>I recommend Mark Kamin of Mark Kamin &amp; Associates to any company creating a company of excellence and high performance. Mark Kamin has worked with myself, my Regional Directors and my Store Managers for over 10 years. During those 10+ years, our company experienced exponential growth while significantly reducing employee turnover at both the management level and salesperson level.</p><p>Mark’s training focused on integrity, authenticity, communication and leadership. I continued working with Mark and his firm because we achieved results that were extraordinary. Mark Kamin &amp; Associates helped us turn our biggest breakdowns into our biggest breakthroughs.</p><p>If you want or need help in creating a culture of integrity and transform your company to one that is consistently breaking records, Mark Kamin &amp; Associates can help you create it quickly.</p>"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Shawn S. Seals, Chief Revenue Officer",
+    "href": null
+   }
+  ]
+ ]
+}

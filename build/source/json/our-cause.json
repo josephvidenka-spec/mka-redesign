@@ -1,0 +1,28 @@
+{
+ "title": "Our Cause - Mark Kamin & Associates",
+ "description": "",
+ "og_image": null,
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "OUR CAUSE",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "More than 20,000 Ukrainian children have been abducted by Russia. We believe in protecting the most vulnerable. We proudly support the efforts to help Ukrainian children safely reunite with their families and communities. We invite you to join us in making a difference, click the link below to learn how.",
+    "href": null
+   },
+   {
+    "t": "button",
+    "text": "learn more",
+    "href": "https://weareallukrainiansusa.org/"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "title": "Our Team - Peter McRae - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2026/05/Peter-Headshot-2026.jpg",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Peter McRae",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2026/05/Peter-Headshot-2026.jpg",
+    "alt": "",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Partner and Senior Program Leader",
+    "href": null
+   },
+   {
+    "t": "text",
+    "html": "<p>He is passionate about transforming organizational cultures and developing leaders.</p><p>Peter consults with organizations to elevate performance — strengthening communication, leadership, and accountability across teams. His work produces measurable gains in productivity, alignment, and engagement, along with increases in revenue, retention, and faster execution. In business development, he trains teams in a consultative approach that transforms how they connect, develop opportunities, and close, consistently driving significant growth in sales.</p><p>He has deep expertise in the construction, commercial real estate, finance, marketing, and supply chain industries, and many others.</p><p>Peter has worked with organizations such as Ascent Housing, Ascent Real Estate, Calamita Wealth Management, Climeworks, Knowmad Digital Marketing, Kuester Real Estate Services, Lucrum Consulting, Medalist, Monarch Mortgage, Old North State Masonry, QMax Industries, RAM Pavement, SL Nausbaum Realty Group, Spot On Marketing, and Wells Fargo Home Mortgage.</p><p>Peter lives in Charlotte, NC, and has three grown children.</p>"
+   }
+  ]
+ ]
+}

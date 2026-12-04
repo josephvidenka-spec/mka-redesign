@@ -1,0 +1,34 @@
+{
+ "title": "Colliers - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2024/09/Colliers-Logo.png",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "colliers",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2024/09/Colliers-Logo.png",
+    "alt": "",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "text",
+    "html": "I have had the privilege of working with May Wang as my business coach for nearly a decade, and I can confidently say that her guidance and support have been instrumental in driving the momentum in my business. May worked side by side with me, helping me navigate through various challenges and consistently guiding me towards effective solutions.\n\nHer genuine care for my success was evident in every session, as she not only helped me identify and address issues but also empowered me to manage them with confidence. May’s ability to listen, understand, and provide actionable insights made a significant impact on both my personal growth and my business achievements.\n\nI am deeply grateful for the support May provided throughout our time working together. She was more than just a coach; she was a vital part of my team, committed to seeing me succeed. I highly recommend May Wang to anyone who is seeking to reach the next level in their business and make a lasting impact on their community."
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Ray Lopez, Vice President, CCIM",
+    "href": null
+   }
+  ]
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "title": "Our Team - Me'Shel Riedel - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2025/04/Me-Shel-headshot.jpg",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Me'Shel Riedel",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2025/04/Me-Shel-headshot.jpg",
+    "alt": "",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Associate Program Leader",
+    "href": null
+   },
+   {
+    "t": "text",
+    "html": "<p>Me’Shel is a seasoned coaching consultant with over 40 years of experience in planning, strategic coaching, execution, and management. Through her deep expertise in sales, leadership development, and strategic business consulting, she drives growth and transformation for individuals and organizations. With a focus on mid-market and enterprise-level companies—particularly those navigating growth, mergers, acquisitions, turnover, or talent loss—Me’Shel helps leaders address complex challenges with clarity and confidence.</p><p>Renowned for delivering measurable results, she has designed and led high-impact training and mentoring programs that increased participation by 23%. One of her most notable accomplishments includes leading a team to close 290 contracts in a single year—a dramatic increase from just 26 the year before.</p><p>Beyond sales performance, Me’Shel is deeply committed to transforming and elevating workplace culture and communication. She works closely with teams to foster alignment, engagement, and effectiveness, helping to build stronger, more resilient organizations. Her coaching empowers thousands to achieve meaningful personal and professional growth.</p><p>Me’Shel lives in St. Louis with her partner, Diane.</p>"
+   }
+  ]
+ ]
+}

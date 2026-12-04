@@ -1,0 +1,34 @@
+{
+ "title": "Our Team - Matthew Woodhill - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2022/06/Matthew-Headshot-cropped.jpg",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Matthew Woodhill",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Matthew-Headshot-cropped.jpg",
+    "alt": "Matthew Woodhill",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Operations Manager",
+    "href": null
+   },
+   {
+    "t": "text",
+    "html": "<p>Matthew is responsible for the management of contracting, invoicing, payment processing, scheduling, and other internal and client-facing operations. Although not delivering the firm’s programs and coaching, he is experienced in the firm’s unique methodology, having participated in the courses that underpin this work since 1996.</p><p>Matthew brings over 14 years of career experience facilitating businesses’ growth by developing and maintaining systems for sales, operations, and information technology. He also earned a Bachelor of Arts degree in Marketing and Entrepreneurship from the University of Houston’s Bauer College of Business.</p>"
+   }
+  ]
+ ]
+}

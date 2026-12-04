@@ -1,0 +1,44 @@
+{
+ "title": "UVEST Financial - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2022/06/UVEST-Financial-Testimonials.png",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "UVEST Financial",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/UVEST-Financial-Testimonials.png",
+    "alt": "UVEST Financial Testimonial",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "text",
+    "html": "<p>Mark Kamin &amp; Associates, has helped me see the future from what is possible. I have moved from being maximized [maxed out] to actually maximizing the value that I can provide to our company. This shift has been one of the most empowering things that has happened to me in my career.</p>"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Senior Vice President, Operations & Technical",
+    "href": null
+   },
+   {
+    "t": "text",
+    "html": "<p>We were overwhelmed with doing and not leading. We were tired from working endless hours and saw no light at the end of the tunnel given the current path. We wanted to be the best we could be and had an insatiable desire to get there. Working smarter was the only way out. We didn’t have the money either. It was not an easy decision [to hire Marcea Wolf-Carter and her team]. That said I would make the same decision 100 times again.</p>"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Chief Operations Officer",
+    "href": null
+   }
+  ]
+ ]
+}

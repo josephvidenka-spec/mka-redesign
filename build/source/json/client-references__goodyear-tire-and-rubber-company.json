@@ -1,0 +1,34 @@
+{
+ "title": "Goodyear Tire and Rubber Company - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2022/06/Goodyear-Tire-and-Rubber-Company-Testimonial.jpeg",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Goodyear Tire and Rubber Company",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Goodyear-Tire-and-Rubber-Company-Testimonial.jpeg",
+    "alt": "Goodyear Tire and Rubber Company",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "text",
+    "html": "<h3><b>Performance Coaching &amp; Training</b></h3><p>I have known and worked with Mark Kamin for over 20 years. I first worked with Mark when I was the Training Manager for the Department of Public Works in the City of Houston. Mark did remarkable work with our Public Works first-line supervisors in improving their communication skills. I continued to work with Mark when I became the Organizational Development Manager for the Goodyear Chemical Division. Mark worked with all levels of management in the Chemical Division – from top leadership to first-line supervisors – as well as teambuilding work with hourly, union employees. In Mark’s work with top leadership and first-line supervisors across the Division, Goodyear managers developed projects which resulted in dramatic improvements. In the Houston Chemical Plant, for example, team efforts produced a decrease in off-spec product that resulted in an annual savings of over $3 MM. After a contentious work stoppage at the Houston Plant, Mark led an intervention with plant management and the leadership of the union which moved the relationship from one of mistrust and conflict to one of common values and commitment – not a small feat. Mark is one of the most honorable men I know. I trust his judgment, his talent, and his unwavering commitment to provide the best possible value for his client.</p>"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Cheryl Sanders Henry, Organizational Development Manager, Goodyear Chemical Division",
+    "href": null
+   }
+  ]
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "title": "Case Studies - Mark Kamin & Associates",
+ "description": "Mark Kamin & Associates clients have great results to share; including Fortune 500 companies, entrepreneurial companies, and business executives.",
+ "og_image": "https://mka-world.com/wp-content/uploads/2023/04/MKA-Logo-new.jpg",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h1",
+    "text": "CASE STUDIES",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Mark Kamin & Associates clients create powerful results. The following case studies detail these clients' experiences.",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "heading",
+    "tag": "h4",
+    "text": "Detroit-Based Talent Management Firm",
+    "href": "https://mka-world.com/wp-content/uploads/2023/04/Executive-Feedback-Report-Detroit-Company.pdf"
+   },
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2023/04/MKA-Case-Study-Executive-Feedback-Report-Detroit-Company-APR-2023-724x1024.jpg",
+    "alt": "",
+    "href": "https://mka-world.com/wp-content/uploads/2023/04/Executive-Feedback-Report-Detroit-Company.pdf",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "h4",
+    "text": "TriSMART Solar",
+    "href": "https://mka-world.com/wp-content/uploads/2023/04/MKA-Case-Study-TriSmart-Solar-NOV-2022.pdf"
+   },
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2023/04/MKA-Case-Study-TriSmart-Solar-NOV-2022-724x1024.jpg",
+    "alt": "",
+    "href": "https://mka-world.com/wp-content/uploads/2023/04/MKA-Case-Study-TriSmart-Solar-NOV-2022.pdf",
+    "caption": null
+   }
+  ],
+  [
+   {
+    "t": "posts",
+    "items": [
+     {
+      "title": "Accelerating Winning Performance in Luxury Sportscar Market",
+      "href": "https://mka-world.com/case-studies/accelerating-winning-performance/",
+      "img": "https://mka-world.com/wp-content/uploads/2023/08/High-Performance-Division-Matick-MKA-Case-Study-2023-scaled-e1690943273135.jpg",
+      "excerpt": "Matick’s Performance Division, established in 2013, offers classic and custom Camaros and Corvettes to enthusiasts from coast to coast. Since 2013, Matick’s Performance Division has",
+      "date": ""
+     },
+     {
+      "title": "Matick Chevrolet Driving Performance",
+      "href": "https://mka-world.com/case-studies/matick-chevrolet/",
+      "img": "https://mka-world.com/wp-content/uploads/2023/08/Matick-Chevrolet-Driving-Performance-MKA-Case-Study-2023.jpg",
+      "excerpt": "George Matick Chevrolet is a driving force for outstanding customer experience in the showroom and the service lane since 1967 in the Motor City.",
+      "date": ""
+     },
+     {
+      "title": "Looking To Create Breakthrough Results?",
+      "href": "https://mka-world.com/case-studies/detroit-based-talent-management-firm/",
+      "img": "https://mka-world.com/wp-content/uploads/2023/04/Detroit-Client-Results.png",
+      "excerpt": "Authentic feedback from top executives of an award-winning mid-sized talent management and recruiting firm after a two-day workshop and six months of implementation coaching.",
+      "date": ""
+     }
+    ]
+   }
+  ]
+ ]
+}

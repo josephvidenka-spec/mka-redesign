@@ -1,0 +1,34 @@
+{
+ "title": "New York Life - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2022/06/New-York-Life.png",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "New York Life",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/New-York-Life.png",
+    "alt": "New York Life",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "text",
+    "html": "<p>Susan Gauthier is very clear on developing distinctions and clarity of thought in the way your coaching group is conducted. I have worked through several situations with her help and feel very good about my sense of purpose and results. I highly recommend Susan for business coaching, training and professional development.</p>"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Carolyn “Kay” Bruns, LUTCF, CFP, CEP",
+    "href": null
+   }
+  ]
+ ]
+}

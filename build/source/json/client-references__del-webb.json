@@ -1,0 +1,44 @@
+{
+ "title": "Del Webb - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2022/06/Del-Webb-Testimonial.jpeg",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Del Webb",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Del-Webb-Testimonial.jpeg",
+    "alt": "Del Webb Testimonial",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "text",
+    "html": "<p>There exists a plateau one can reach where progress leaves the realm of more calls or better procedures, and moves to shifting your relationship to the results. This can be a very dark and scary place. This is the place where Marcea’s light shines brightest.</p>"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "#1 Sales Producer in South West United States, MAIME Award Winner",
+    "href": null
+   },
+   {
+    "t": "text",
+    "html": "<p>The power of your communication and your teaching concept based in human behavior and integrity is a fresh, honorable approach to developing human beings and producing extraordinary results. I have always believed in taking care of the person first and through that work of human development comes a confident, empathetic, enthusiastic, focused sales professional who truly understands what each one of their prospect’s “listening” is.</p>"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Market Leader",
+    "href": null
+   }
+  ]
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "title": "Matick Chevrolet Driving Performance - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2023/08/Matick-Chevrolet-Driving-Performance-MKA-Case-Study-2023.jpg",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Matick Chevrolet Driving Performance",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "button",
+    "text": "Download",
+    "href": "https://mka-world.com/wp-content/uploads/2023/06/Matick-Breakthrough-Results-Case-Study-2023.pdf"
+   },
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "SHARE:",
+    "href": null
+   },
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2023/08/Matick-Chevrolet-Driving-Performance-MKA-Case-Study-2023.jpg",
+    "alt": "",
+    "href": null,
+    "caption": null
+   },
+   {
+    "t": "text",
+    "html": "<p>George Matick Chevrolet is a driving force for outstanding customer experience in the showroom and the service lane since 1967 in the Motor City.</p>"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "title": "Our Team - Marcus Cracknell - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2024/11/Marcus-Headshots_new.jpg",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Marcus Cracknell",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2024/11/Marcus-Headshots_new.jpg",
+    "alt": "",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Associate Program Leader​",
+    "href": null
+   },
+   {
+    "t": "text",
+    "html": "<p>Marcus excels in team performance coaching and project management, having extensively trained people in these arenas. Since graduating from one of the top universities in England, Marcus has been making professional training and development available to people across Europe and North America.</p><p>Specializing in state-of-the-art management methodologies, straight communication, and bringing integrity to whatever clients are dealing with, Marcus has the ability to cut to the heart of the matter which instils leaders with a ‘take no prisoners’ approach to cleaning up their mess and getting business to work.</p>"
+   }
+  ]
+ ]
+}

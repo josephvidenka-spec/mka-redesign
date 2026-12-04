@@ -1,0 +1,34 @@
+{
+ "title": "Baltimore Orioles - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2022/06/Baltimore-Orioles-logo.jpeg",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Baltimore Orioles",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Baltimore-Orioles-logo.jpeg",
+    "alt": "Baltimore Orioles logo",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "text",
+    "html": "<p>I cannot speak highly enough about Mark Kamin &amp; Associates’ skill and expertise. I engaged MKA to help me build a more effective team and to assist in navigating the complex interpersonal dynamics of leading a large, volunteer-driven organization. Cookie Boudreaux provided strategies and tactics that were spot on, and she became a trusted adviser from day one.  I recommend Cookie 100%!</p>"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Jennifer Grondahl, CFRE, Senior Vice President, Community Development & Communications",
+    "href": null
+   }
+  ]
+ ]
+}

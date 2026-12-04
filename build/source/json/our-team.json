@@ -1,0 +1,441 @@
+{
+ "title": "Our Team - Mark Kamin & Associates - Team Members",
+ "description": "The team at Mark Kamin & Associates is made up of highly skilled people with a wide range of professional backgrounds. We work together and create success for our clients.",
+ "og_image": "https://mka-world.com/wp-content/uploads/2022/06/Mark-headshot.jpg",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h1",
+    "text": "OUR TEAM",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Mark Kamin & Associates team members are highly trained individuals with a diverse background of experience from a multitude of industries. We have coached and trained thousands of individuals and organizations creating unprecedented breakthrough in performance.",
+    "href": "https://mka-world.com"
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Mark-headshot.jpg",
+    "alt": "",
+    "href": "https://mka-world.com/our-team/mark-kamin/",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Mark Kamin",
+    "href": "https://mka-world.com/our-team/mark-kamin/"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Founder and Chief Executive Officer",
+    "href": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Houston, TX",
+    "href": null
+   },
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/May-Headshot.jpg",
+    "alt": "",
+    "href": "https://mka-world.com/our-team/may-wang/",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "May Wang",
+    "href": "https://mka-world.com/our-team/may-wang/"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Partner, Owner and Chief Operating Officer",
+    "href": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Houston, TX",
+    "href": null
+   },
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Cookie-Heashot.jpg",
+    "alt": "",
+    "href": "https://mka-world.com/our-team/cookie-boudreaux/",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Cookie Boudreaux",
+    "href": "https://mka-world.com/our-team/cookie-boudreaux/"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Partner, Owner and Senior Program Leader",
+    "href": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Sarasota, FL",
+    "href": null
+   },
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2026/08/Gray-Videnka.jpg",
+    "alt": "",
+    "href": "https://mka-world.com/our-team/gray-videnka/",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Gray Videnka",
+    "href": "https://mka-world.com/our-team/gray-videnka/"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Partner and Program Leader",
+    "href": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Sarasota, FL",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Kenda-Le-headshot.jpg",
+    "alt": "Kenda-Le Pernin",
+    "href": "https://mka-world.com/our-team/kenda-le-pernin/",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Kenda-Le Pernin",
+    "href": "https://mka-world.com/our-team/kenda-le-pernin/"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Partner and Senior Program Leader",
+    "href": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "New York, NY",
+    "href": null
+   },
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Marcea-headshot.jpg",
+    "alt": "",
+    "href": "https://mka-world.com/our-team/marcea-wolf-carter/",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Marcea Wolf-Carter",
+    "href": "https://mka-world.com/our-team/marcea-wolf-carter/"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Partner, Owner and Senior Program Leader",
+    "href": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Charlotte, NC",
+    "href": null
+   },
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2026/05/McRae.jpg",
+    "alt": "",
+    "href": "https://mka-world.com/our-team/peter-mcrae/",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Peter McRae",
+    "href": "https://mka-world.com/our-team/peter-mcrae/"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Partner and Senior Program Leader",
+    "href": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Charlotte, NC",
+    "href": null
+   },
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Susan-headshot.jpg",
+    "alt": "Susan Gauthier",
+    "href": "https://mka-world.com/our-team/susan-gauthier/",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Susan Gauthier",
+    "href": "https://mka-world.com/our-team/susan-gauthier/"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Partner, Owner and Senior Program Leader",
+    "href": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Detroit, MI",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2024/08/Shawn-Seals-1.jpg-1.jpg",
+    "alt": "",
+    "href": "https://mka-world.com/our-team/shawn-seals/",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Shawn Seals",
+    "href": "https://mka-world.com/our-team/shawn-seals/"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Partner and Program Leader",
+    "href": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Austin TX",
+    "href": null
+   },
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Cristina-headshot-website.jpg",
+    "alt": "Christina Hutchinson",
+    "href": "https://mka-world.com/our-team/christina-hutchinson/",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Christina Hutchinson",
+    "href": "https://mka-world.com/our-team/christina-hutchinson/"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Associate Program Leader",
+    "href": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Houston, TX",
+    "href": null
+   },
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2024/01/Kate-Headshot-4.jpg",
+    "alt": "",
+    "href": "https://mka-world.com/our-team/kate-sneeuwjagt/",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Kate Sneeuwjagt",
+    "href": "https://mka-world.com/our-team/kate-sneeuwjagt/"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Associate Program Leader",
+    "href": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "London, England",
+    "href": null
+   },
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2024/11/Marcus-Headshots_new.jpg",
+    "alt": "",
+    "href": "https://mka-world.com/our-team/marcus-cracknell/",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Marcus Cracknell",
+    "href": "https://mka-world.com/our-team/marcus-cracknell/"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Associate Program Leader",
+    "href": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "London, England",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2025/04/Riedel.jpg",
+    "alt": "",
+    "href": "https://mka-world.com/our-team/our-team-shel-riedel/",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Me'Shel Riedel",
+    "href": "https://mka-world.com/our-team/our-team-shel-riedel/"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Associate Program Leader",
+    "href": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "St Louis, MO",
+    "href": null
+   },
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Michele-headshot.jpg",
+    "alt": "Michele Clay",
+    "href": "https://mka-world.com/our-team/michele-clay/",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Michele Clay",
+    "href": "https://mka-world.com/our-team/michele-clay/"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Senior Program Leader",
+    "href": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Detroit, MI",
+    "href": null
+   },
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2024/03/Carla-Everett-Headshot-3.jpg",
+    "alt": "",
+    "href": "https://mka-world.com/our-team/carla-everett/",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Carla Everett",
+    "href": "https://mka-world.com/our-team/carla-everett/"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Operations Manager",
+    "href": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Houston, TX",
+    "href": null
+   },
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Toni-headshot.jpg",
+    "alt": "Toni Kendall",
+    "href": "https://mka-world.com/our-team/toni-kendall/",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Toni Kendall",
+    "href": "https://mka-world.com/our-team/toni-kendall/"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Partner and Senior Program Leader",
+    "href": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "San Francisco, CA",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "cta",
+    "title": "Join Our Team",
+    "html": "Mark Kamin & Associates is expanding and hiring new qualified associates. We have been providing client companies with the world’s best professional development and education services for since 1983 and we are looking for highly qualified people who can grow with us.",
+    "button": "CAREER OPPORTUNITIES",
+    "href": "https://mka-world.com/careers/",
+    "img": null
+   }
+  ]
+ ]
+}

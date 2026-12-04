@@ -1,0 +1,34 @@
+{
+ "title": "Duperon - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2022/06/Duperon-Testimonial.jpeg",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Duperon",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Duperon-Testimonial.jpeg",
+    "alt": "Duperon",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "text",
+    "html": "<p>Last year we broke all company records and grew 37%, had a before-tax profit of 20%, sold and installed our first non-continental export, hired three power-house teammates, began what will be a 5-year exit-strategy from my role as a Chief Operating Officer for the company, and began growing a leadership team while continuing to have an INCREDIBLE work culture.</p><p>When audited for a lean manufacturing program last year, the consultant was impressed with how well our company is being run. These results were on top of 25%+ growth per year for the last three years.</p><p>If you are up to big things, if you notice that you can only go so far before you get stopped, if you want to expand in ways that you have previously thought impossible, then I highly recommend working with Mark Kamin &amp; Associates.</p>"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Tammy L. Bernier, Vice President & COO",
+    "href": null
+   }
+  ]
+ ]
+}

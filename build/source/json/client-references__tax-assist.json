@@ -1,0 +1,34 @@
+{
+ "title": "Tax Assist - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2024/10/taxassist_accountants_logo.jpeg",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Tax Assist Accountants",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2024/10/taxassist_accountants_logo.jpeg",
+    "alt": "",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "text",
+    "html": "<p>Working with Marcus over the last few years has provided me with the tools and practices to allow me to incrementally grow my business in terms of revenue and profitability. As well as leaving me with the peace of mind in order to be more present to enjoy moments outside of work.</p>"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Awais Idris – Director of Bracknell Branch",
+    "href": null
+   }
+  ]
+ ]
+}

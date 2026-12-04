@@ -1,0 +1,34 @@
+{
+ "title": "Lucent Technologies - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2022/06/Lucent-Technologies-Testionial.jpeg",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Lucent Technologies",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Lucent-Technologies-Testionial.jpeg",
+    "alt": "Lucent Technologies",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "text",
+    "html": "<p>I would like to take this opportunity to thank you, Mark, and acknowledge the contributions that you have made to the people in the organizations that I have led. Your “tough love” style has rejuvenated and brought out the best in my supervisory and management team. They – and I – know where we stand and “stand taller” in that stand as a result of your training. Many participants have told me that their personal and work lives have been re-ignited as a result of your training. Thanks also for your personal commitment to me. Best wishes for continued success.</p>"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "William G. Scheerer, Vice President, Infrastructure Operation",
+    "href": null
+   }
+  ]
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "title": "Our Team - Cornelia M. Flannery - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2022/06/Cornelia-headshot.jpg",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Cornelia M. Flannery",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Cornelia-headshot.jpg",
+    "alt": "Cornelia M. Flannery",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Associate Program Leader",
+    "href": null
+   },
+   {
+    "t": "text",
+    "html": "<p>Cornelia M. Flannery has 25 years of experience in business development and social-sector leadership in multicultural environments in nonprofit and for-profit industries. Her life-long dedication to DEI (Diversity, Equity &amp; Inclusion) began as a young volunteer babysitter for neglected and abused children at a local family center and grew into a distinguished career of delivering transformational education and empowerment to individuals, teams and organizations committed to making a difference. As an author, speaker, coach, program leader and fundraiser, Cornelia has had an impact on performance across the globe. She has engaged world leaders, humanitarians, corporate founders, economists, politicians and celebrities through her work.</p><p>Cornelia specializes in a unique relationship-based approach to identify core values, generate authentic communication, overcome obstacles and inspire impeccable integrity. Through the implementation of customized program design, team building and leadership coaching, her clients consistently produce breakthrough results in the experience of aliveness, power and performance.</p><p>She holds a Bachelor’s Degree in Marketing from the University of Scranton and a Masters Degree in Spiritual Psychology from the University of Santa Monica. At home, she and her husband can be found playing ninja warrior games and conducting far-out science experiments with their young daughter.</p>"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "title": "Our Team - May Wang - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2022/06/May-Headshot.jpg",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "May Wang",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/May-Headshot.jpg",
+    "alt": "",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Partner, Owner and Chief Operating Officer",
+    "href": null
+   },
+   {
+    "t": "text",
+    "html": "<p>As a Partner with Mark Kamin and Associates, May Wang has over 20 years of experience in bringing human and organization performance to the next level. Through a combination of performance coaching, team alignment and leadership development training, May works with leaders and their teams to approach critical objectives in new ways, from measurable cost savings to dramatic productivity improvements. Clients credit May for her acumen in assessing the current situation, and helping them to develop and implement strategies that drive the desired results over time.</p><p>Her education, training and coaching specialties include:</p><ul><li>Developing leaders through a proven leadership framework such that they exercise leadership powerfully under any circumstances and be a leader as their natural self-expression.</li><li>Generating a new level of productivity for individuals and teams in dealing with the ever increasing demands of business with a renewed sense of freedom and peace of mind via Mission Control Productivity and Accomplishment Program.</li><li>Transforming and aligning organizational culture with its strategies and objectives where people think newly, engage passionately and thrive to produce unprecedented results.</li><li>Coaching and empowering teams and individuals at all levels to powerfully serve their organizations in the context of integrity, accountability, leadership, contribution and excellence.</li><li>May holds a M.A. from University of Texas at Austin in Adult Education and Human Resource Development Leadership.</li></ul><p>Fluent in English as well as in Mandarin Chinese, May is active in the Houston Asian Community and served as the Chairperson of the Asian Chamber of Commerce.</p>"
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2023/04/PVSA-2023-May-Ya-Chieh-Wang-with-Chiling-and-Joel-300x300.jpg",
+    "alt": "",
+    "href": "https://mka-world.com/our-team/may-wang/may-wang-presidents-volunteer-service-award-2023",
+    "caption": "2023 PVSA Gold Medal for May Wang"
+   },
+   {
+    "t": "text",
+    "html": "<p><strong>March, 2023 – May Wang receives gold medal from the President’s Volunteer Service Awards (<a href=\"https://mka-world.com/our-team/may-wang/may-wang-presidents-volunteer-service-award-2023\">read more</a>…)</strong></p>"
+   }
+  ]
+ ]
+}

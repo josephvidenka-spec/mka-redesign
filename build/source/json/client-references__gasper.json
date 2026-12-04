@@ -1,0 +1,34 @@
+{
+ "title": "Gasper - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2024/10/image-7.jpg",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Gasper",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2024/10/image-7-1024x409.jpg",
+    "alt": "",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "text",
+    "html": "<p>I have been working with Marcus for 3 years. During this time, I have elevated my attitude towards my word/promises to a level that did not exist for me before. Through this, I have access to a life based on power, freedom, and peace of mind. I have the possibility to live and work by choice rather than as a reaction to circumstances. And it’s about living a life that works no matter what. <br/><br/></p><p>Thank you, Marcus, for your selflessness and faith in me. You truly have the power and dedication to elevate performance in people’s lives.</p>"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Jurij Gasper – CEO",
+    "href": null
+   }
+  ]
+ ]
+}

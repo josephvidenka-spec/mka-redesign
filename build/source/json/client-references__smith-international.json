@@ -1,0 +1,34 @@
+{
+ "title": "Smith International - Mark Kamin & Associates",
+ "description": "",
+ "og_image": "https://mka-world.com/wp-content/uploads/2022/06/Smith-International-Testimonial.jpeg",
+ "sections": [
+  [
+   {
+    "t": "heading",
+    "tag": "h2",
+    "text": "Smith International",
+    "href": null
+   }
+  ],
+  [
+   {
+    "t": "image",
+    "src": "https://mka-world.com/wp-content/uploads/2022/06/Smith-International-Testimonial.jpeg",
+    "alt": "Smith International Testimonial",
+    "href": "#",
+    "caption": null
+   },
+   {
+    "t": "text",
+    "html": "<p>I wanted to share these thoughts with you about the Leadership, Management and Coaching program held at Smith: We feel that your program has “shocked” our management curriculum to life. Your powerful and unique process is not for the faint of heart. It will break through the preverbal walls of the typical leadership, management and coaching styles. Unlike any other leadership, management and coaching program, the concepts are complex and intense. Within our organization, it has been quoted as being “the best course ever taken on leadership” and “a great experience”.</p>"
+   },
+   {
+    "t": "heading",
+    "tag": "div",
+    "text": "Lacey Hedrick, Corporate Training and Development Manager",
+    "href": null
+   }
+  ]
+ ]
+}
